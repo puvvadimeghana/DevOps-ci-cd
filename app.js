@@ -3,7 +3,7 @@ const express = require('express');
 const app = express();
 
 app.get('/', (req, res) => {
-    res.send('congratulations You have successfully implemented the DevOps END-to-END project');
+    res.send('Congratulations You have successfully implemented the DevOps END-to-END project');
 });
 
 app.listen(3000, () => {
