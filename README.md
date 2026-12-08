@@ -310,7 +310,7 @@ const express = require('express');
 const app = express();
 
 app.get('/', (req, res) => {
-    res.send('DevOps CI/CD Project Working');
+    res.send('congratulations You have successfully implemented the DevOps END-to-END project');
 });
 
 app.listen(3000, () => {
