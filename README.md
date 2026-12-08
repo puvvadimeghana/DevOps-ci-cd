@@ -568,12 +568,3 @@ After completing this project, you will understand:
 * Real-World DevOps Workflow
 
 ---
-
-These enhancements will make the project closer to a production-grade DevOps platform.
-
-Your support helps us create more real-world projects and learning content for the community.
-
-Thank you for watching and happy learning! 🚀
-
-**Presented by DevOps ZPlus Tutorials**
-
