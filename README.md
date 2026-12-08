@@ -571,16 +571,6 @@ After completing this project, you will understand:
 
 These enhancements will make the project closer to a production-grade DevOps platform.
 
-
-## Support the Channel ❤️
-
-If you found this project helpful and learned something new, please:
-
-👍 Like the video
-💬 Leave a comment with your feedback or questions
-🔄 Share it with your friends and fellow DevOps learners
-🔔 Subscribe to the channel for more DevOps, Cloud, Docker, Kubernetes, Jenkins, and CI/CD tutorials
-
 Your support helps us create more real-world projects and learning content for the community.
 
 Thank you for watching and happy learning! 🚀
